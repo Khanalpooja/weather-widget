@@ -2,6 +2,7 @@
 const API = 'https://api.weatherapi.com/v1';
 
 export async function fetchWeather(q, days = 4) {
+  console.log('Fetching weather for', q);
   const key = import.meta.env.VITE_WEATHER_API_KEY;
   if (!key) throw new Error('Missing VITE_WEATHER_API_KEY');
 
