@@ -5,14 +5,16 @@ import CardsGrid from './components/CardsGrid'
 // each card: { id, location, units, data, loading, error }
 export default function App() {
   const [cards, setCards] = useState([
-    { id: crypto.randomUUID(), location: 'Chicago, IL', units: 'C' },
-    { id: crypto.randomUUID(), location: 'New York, NY', units: 'C' },
-    { id: crypto.randomUUID(), location: 'Seattle, WA', units: 'C' },
+    { id: crypto.randomUUID(), location: 'Huntsville, AL', units: 'F' },
+    { id: crypto.randomUUID(), location: 'Knoxville, TN', units: 'F' },
+    { id: crypto.randomUUID(), location: 'Chicago, IL', units: 'F' },
   ])
 
+  // remove card by id and filtering all cards except the one with the given id
   function removeCard(id) {
     setCards(prev => prev.filter(card => card.id !== id))
   }
+
 
   function addCard({ city, units }) {
     if (!city.trim()) return

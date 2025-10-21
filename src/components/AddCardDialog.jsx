@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button'
 
 export default function AddCardDialog({ onAdd }) {
   const [open, setOpen] = useState(false)
-  const [form, setForm] = useState({ city: '', units: 'C' })
+  const [form, setForm] = useState({ city: '', units: 'F' })
 
   function handleAdd() {
     if (!form.city.trim()) return
